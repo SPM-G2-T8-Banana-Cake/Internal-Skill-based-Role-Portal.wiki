@@ -1,1 +1,1 @@
-© 2023 SPM T8 Banana Cake
+© 2023 SPM G2 T8 Banana Cake
